@@ -42,6 +42,7 @@ Texterna i förrådet är originalet sedan 2026-10-28. Före dess var originalet
 3. Bilderna kopieras till webbplatsen. En SVG-bild läggs in direkt i sidan, så att länkarna i den fungerar.
 4. Webbplatsens ikon (`bygg/ikon/`) kopieras till roten. Den är Samhällskartan förenklad, med samma färger och placering. Stora storlekar har TSS i mitten (original `ikon-med-TSS.svg`), små har en gul punkt (original `favicon.svg`). PNG- och ICO-filerna ritas om från dem om ikonen ändras, och samma filer ligger i `site/` i tss-www.
 5. Bygget skriver också sitemap, robots.txt och CNAME, och listar problem i loggen för körningen: länkar som inte hittar sin sida, bilder som saknas och sidor som saknas eller står fel i `Sidordning.md`.
+6. Bygget jämför varje sida med förra publiceringen (`sidor.json` på webbplatsen). En sida som inte har ändrats behåller sitt datum i sitemap. Efter publiceringen anmäls de ändrade sidorna till IndexNow, så att Bing och andra sökmotorer som använder IndexNow hämtar dem snabbare. Nyckelfilen ligger i webbplatsens rot. Resultatet syns i sammanfattningen för körningen.
 
 Bygga själv (kräver pandoc och Python 3.10 eller senare):
 

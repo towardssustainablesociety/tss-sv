@@ -69,6 +69,7 @@ Utöver det som står i Skrivregler.md:
 - Samhällskartan är en SVG med riktiga länkar: `texter/Vårt samhälle/Samhällskartan/Samhällskartan.svg`. Den ändras enligt `forvaltning/Objektregister Samhällskartan.md`, i båda språken.
 - Bygget ska fungera med Python 3.10 och kräver pandoc.
 - **Besöksstatistik:** GoatCounter, utan kakor, sedan 2026-11-04. Skriptraderna står i `bygg/bygg.py` (`MATNING`) och i tss-www (`bygg-sprak.py` och `site/index.html`). I statistiken börjar adresserna med `sv/`, `en/` eller `www/`. Sidan Om TSS berättar om mätningen; tas mätningen bort ska också den meningen bort.
+- **Sökmotorer:** Search Console och Bing Webmaster Tools. Sedan 2026-12-08 anmäls ändrade sidor till IndexNow vid varje publicering (sv och en). Bygget jämför med `sidor.json` på webbplatsen, och sitemap får ändringsdatum per sida. Nyckeln står i `bygg/bygg.py` (`INDEXNOW_NYCKEL`).
 
 ## 5. Läge 2026-10-31
 

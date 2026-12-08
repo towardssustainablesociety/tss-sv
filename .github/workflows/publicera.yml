@@ -1,6 +1,7 @@
 # Bygger TSS och publicerar på GitHub Pages vid varje ändring i main.
 # Ligger i förrådet som .github/workflows/publicera.yml.
 # Skarp publicering sedan 2026-10-28 (förvaltningsplanen, steg 7). Lägg till --noindex för att dölja webbplatsen för sökmotorer igen.
+# Efter publiceringen anmäls ändrade sidor till IndexNow (Bing m.fl.). Bygget jämför med sidor.json på den publicerade webbplatsen.
 name: Bygg och publicera
 
 on:
@@ -20,6 +21,8 @@ concurrency:
 jobs:
   bygg:
     runs-on: ubuntu-24.04
+    outputs:
+      indexnow: ${{ steps.bygg.outputs.indexnow }}
     steps:
       - uses: actions/checkout@v4
 
@@ -28,13 +31,18 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y pandoc
 
+      - name: Hämta förra publiceringens sidlista
+        run: curl -sfL https://sv.towardssustainablesociety.org/sidor.json -o forra.json || echo '{}' > forra.json
+
       - name: Bygg webbplatsen
+        id: bygg
         env:
           TSS_FORRAD: ${{ github.server_url }}/${{ github.repository }}
         run: |
-          python3 bygg/bygg.py texter _site --sprak | tee bygglogg.txt
+          python3 bygg/bygg.py texter _site --sprak --forra forra.json --indexnow indexnow.json | tee bygglogg.txt
           echo '### Bygget' >> "$GITHUB_STEP_SUMMARY"
           sed 's/^/    /' bygglogg.txt >> "$GITHUB_STEP_SUMMARY"
+          if [ -s indexnow.json ]; then echo "indexnow=$(cat indexnow.json)" >> "$GITHUB_OUTPUT"; fi
 
       - uses: actions/upload-pages-artifact@v3
         with:
@@ -49,3 +57,20 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  indexnow:
+    needs: [bygg, publicera]
+    if: needs.bygg.outputs.indexnow != ''
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Anmäl ändrade sidor till IndexNow
+        env:
+          ANMALAN: ${{ needs.bygg.outputs.indexnow }}
+        run: |
+          sleep 60   # ge GitHub Pages tid att lägga ut nyckelfilen
+          svar=$(printf '%s' "$ANMALAN" | curl -s -o /dev/null -w '%{http_code}' -X POST https://api.indexnow.org/indexnow \
+            -H 'Content-Type: application/json; charset=utf-8' --data-binary @-)
+          antal=$(printf '%s' "$ANMALAN" | python3 -c 'import json,sys; print(len(json.load(sys.stdin)["urlList"]))')
+          echo "### IndexNow" >> "$GITHUB_STEP_SUMMARY"
+          echo "$antal sidor anmälda, svar $svar (200 eller 202 = mottaget)" | tee -a "$GITHUB_STEP_SUMMARY"
+          case "$svar" in 200|202) ;; *) exit 1 ;; esac

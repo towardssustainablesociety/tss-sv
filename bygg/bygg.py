@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """TSS: bygger statisk webbplats från markdown.
-python3 bygg.py SRC UT [--preview] [--noindex] [--lang sv|en] [--namn FIL] [--sprak]
+python3 bygg.py SRC UT [--preview] [--noindex] [--lang sv|en] [--namn FIL] [--sprak] [--forra FIL --indexnow FIL]
 
 --preview  länkar till index.html (för att öppna filerna direkt i Safari) och noindex
 --noindex  vanliga länkar, men sökmotorerna ombeds att inte indexera
@@ -9,10 +9,13 @@ python3 bygg.py SRC UT [--preview] [--noindex] [--lang sv|en] [--namn FIL] [--sp
            bredvid bygg/). Behövs för --sprak.
 --sprak    slår på språklänken till motsvarande sida på det andra språket, hreflang och
            länken till språkvalet på www. Används när båda språkversionerna är publicerade.
+--forra    sidor.json från den publicerade webbplatsen (tom fil eller {} om den saknas). Sidor som
+           inte har ändrats behåller sitt datum i sitemap, och bara ändrade sidor anmäls till IndexNow.
+--indexnow fil att skriva IndexNow-anmälan till (JSON). Skrivs bara om någon sida har ändrats.
 Miljövariabel TSS_FORRAD: adress till förrådet på GitHub; ger en länk i sidfoten.
 Kräver pandoc. Fungerar med Python 3.10.
 Licens: CC BY-SA 4.0 (se LICENSE)."""
-import os, sys, re, shutil, subprocess, unicodedata, html, collections, datetime
+import os, sys, re, shutil, subprocess, unicodedata, html, collections, datetime, hashlib, json
 from urllib.parse import unquote
 
 SRC, OUT = sys.argv[1], sys.argv[2]
@@ -26,6 +29,13 @@ SPRAK = '--sprak' in sys.argv
 HERE = os.path.dirname(os.path.abspath(__file__))
 NAMN = arg('--namn', os.path.join(HERE, '..', 'forvaltning', 'Ordlista svenska-engelska.md'))
 WWW = 'https://www.towardssustainablesociety.org/'
+FORRA = arg('--forra', '')
+INDEXNOW = arg('--indexnow', '')
+
+# IndexNow: meddelar Bing (och andra sökmotorer som använder IndexNow) vilka sidor som har ändrats.
+# Nyckeln är inte hemlig. Den ligger som en fil i webbplatsens rot, så att sökmotorn ser att anmälan kommer
+# från webbplatsens ägare. Samma nyckel i båda språken. Själva anmälan skickas av publicera.yml efter publiceringen.
+INDEXNOW_NYCKEL = '5125404fdb9895b412208a12280cce90'
 
 # Besöksräkning med GoatCounter (utan kakor). Sökvägen får webbplatsens första led, så att sv, en och www
 # hålls isär i statistiken. Samma rader står i tss-www (bygg-sprak.py och site/index.html). Ta bort raderna här
@@ -298,15 +308,37 @@ for p in pages.values():
         '{{FORRAD}}': f' · <a href="{html.escape(FORRAD, quote=True)}">{L["forrad"]}</a>' if FORRAD else '',
     }.items():
         page = page.replace(k, v)
+    p['hash'] = hashlib.sha256(page.encode('utf-8')).hexdigest()
     os.makedirs(os.path.join(OUT, p['url']), exist_ok=True)
     with open(os.path.join(OUT, p['url'], 'index.html'), 'w', encoding='utf-8') as fh: fh.write(page)
 
-# sitemap, robots, CNAME
+# ---- ändrade sidor: jämför med förra publiceringen (sidor.json) ----
 today = datetime.date.today().isoformat()
+forra = {}
+if FORRA:
+    try: forra = json.load(open(FORRA, encoding='utf-8'))
+    except (OSError, ValueError): forra = {}
+    if not isinstance(forra, dict): forra = {}
+andrade = []
+for p in pages.values():
+    f = forra.get(p['url'])
+    if isinstance(f, dict) and f.get('hash') == p['hash'] and f.get('datum'): p['datum'] = f['datum']
+    else: p['datum'] = today; andrade.append(BASE + '/' + p['url'])
+with open(os.path.join(OUT, 'sidor.json'), 'w', encoding='utf-8') as fh:
+    json.dump({p['url']: dict(hash=p['hash'], datum=p['datum']) for p in sorted(pages.values(), key=lambda p: p['url'])},
+              fh, ensure_ascii=False, indent=0)
+if not NOINDEX:
+    with open(os.path.join(OUT, INDEXNOW_NYCKEL + '.txt'), 'w') as fh: fh.write(INDEXNOW_NYCKEL)
+if INDEXNOW and FORRA and andrade and not NOINDEX:
+    with open(INDEXNOW, 'w', encoding='utf-8') as fh:
+        json.dump(dict(host=BASE.split('//')[1], key=INDEXNOW_NYCKEL, keyLocation=f'{BASE}/{INDEXNOW_NYCKEL}.txt',
+                       urlList=sorted(andrade)), fh, ensure_ascii=False)
+
+# sitemap, robots, CNAME
 with open(os.path.join(OUT, 'sitemap.xml'), 'w') as fh:
     fh.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
     for p in sorted(pages.values(), key=lambda p: p['url']):
-        fh.write(f'  <url><loc>{BASE}/{p["url"]}</loc><lastmod>{today}</lastmod></url>\n')
+        fh.write(f'  <url><loc>{BASE}/{p["url"]}</loc><lastmod>{p["datum"]}</lastmod></url>\n')
     fh.write('</urlset>\n')
 with open(os.path.join(OUT, 'robots.txt'), 'w') as fh:
     if NOINDEX: fh.write('User-agent: *\nDisallow: /\n')
@@ -315,6 +347,7 @@ with open(os.path.join(OUT, 'CNAME'), 'w') as fh: fh.write(BASE.split('//')[1] +
 
 # ---- rapport ----
 print(f'{len(pages)} sidor, {nimgs + 1} bilder')
+if FORRA: print(f'Ändrade sidor sedan förra publiceringen: {len(andrade)}' + (' (anmäls till IndexNow)' if INDEXNOW and andrade and not NOINDEX else ''))
 for x in problems: print('PROBLEM:', x)
 for n in pages:
     if not linked[n]: print('Ingen brödtext/Kopplingar-länk till:', n, '(nås via navigeringen)')
