@@ -1,3 +1,5 @@
+<!-- beskrivning: De nio planetära gränserna på vanlig svenska: vilka som är överskridna, och hur de hänger ihop med ekonomin, demokratin och ett gott liv för alla. -->
+
 Planetära gränser är ett vetenskapligt ramverk som beskriver gränser för jordens stabilitet och motståndskraft. Det togs fram 2009 av en forskargrupp under ledning av Johan Rockström vid Stockholm Resilience Centre. Ramverket pekar ut nio processer i jordsystemet som tillsammans håller jorden stabil och som påverkas av mänsklig aktivitet.
 
 Tanken är att det finns ett **säkert handlingsutrymme** för mänskligheten inom dessa gränser. Om mänsklig påverkan överskrider en gräns ökar risken för förändringar som kan försämra jordens förmåga att bära mänskligt liv och samhällsutveckling. Gränserna hänger dessutom ihop, så att en förändring inom ett område kan påverka andra delar av jordsystemet.
