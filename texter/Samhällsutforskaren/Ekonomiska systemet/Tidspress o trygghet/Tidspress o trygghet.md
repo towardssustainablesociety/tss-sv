@@ -1,3 +1,5 @@
+<!-- beskrivning: Varför får hållbarheten alltid vänta? Om tidspress i företag, kommuner och vardag, och hur trygghet och gemensamma regler gör långsiktighet möjlig. -->
+
 ## Varför får hållbarheten alltid vänta?
 
 Därför att den som är pressad tar hand om det som brinner först. "Vi måste sänka kostnaderna." "Annars förlorar vi kunderna." "Ekonomin blöder, hållbarheten får vi ta sedan." "Säger vi nej till etableringen förlorar kommunen jobb och skatteintäkter." Varje mening är rimlig för den som säger den. Det handlar inte om dumhet eller ond vilja, utan om **tidspress**: hotet är nära och konkret, medan nyttan av att ställa om ligger långt borta och delas av många.
