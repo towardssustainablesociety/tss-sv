@@ -6,9 +6,9 @@ SDGs är politiskt antagna, men de vilar på ett omfattande internationellt kuns
 
 ## Varför kallar TSS dem inte mål?
 
-På engelska heter de *goals*, och på svenska kallas de ofta de globala målen. Men ordet mål kan betyda mycket olika saker, från ett fotbollsmål till ett projektmål. Ett mål i vanlig mening har en leverans, en tidpunkt och någon som ansvarar för att det blir gjort. SDGs har årtalet 2030, och varje område följs upp med mätbara indikatorer. Men ingen ansvarar för leveransen, och arbetet kommer att behöva fortsätta långt efter 2030. Därför kallar TSS dem hållbarhetsområden. De anger en riktning snarare än en leverans, och det är på dem visionen om ett hållbart samhälle bygger.
+Därför att de anger en riktning, inte en leverans. På engelska heter de *goals*, och på svenska kallas de ofta de globala målen. Men som beskrivs på sidan [Visionen](<../../../Vårt samhälle/Visionen/Visionen.md>) har ett mål en leverans, en tidpunkt och någon som ansvarar för att det blir gjort, medan en vision är en riktning som man inte kan säga nej till. De 17 områdena, som att utrota fattigdomen, att alla ska ha rent vatten och att stoppa förlusten av biologisk mångfald, är sådana riktningar. Arbetet med dem kommer att behöva fortsätta långt efter 2030. Därför kallar TSS dem hållbarhetsområden, och det är på dem visionen om ett hållbart samhälle bygger.
 
-**Agenda 2030** är något annat. Ordet agenda betyder dagordning, och Agenda 2030 är FN:s handlingsplan för arbetet fram till 2030. Den har en sluttidpunkt och liknar därför mer ett projekt. Skillnaden mellan en vision och ett mål beskrivs på sidan [Visionen](<../../../Vårt samhälle/Visionen/Visionen.md>), med nollvisionen för trafiken som exempel.
+**Agenda 2030** är däremot ett mål. Det är FN:s handlingsplan för hur långt arbetet inom hållbarhetsområdena ska ha kommit år 2030. Den har en tidpunkt, delområden som följs upp med mätbara indikatorer, och medlemsländerna har åtagit sig att genomföra den och redovisa hur det går. Hur långt arbetet har kommit beskrivs under *Hur det går med arbetet* längre ned på sidan.
 
 ## SDGs som grund för TSS
 
