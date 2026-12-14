@@ -74,7 +74,7 @@ Teknik, fossilfri energi och kretslopp behövs, men de räcker inte ensamma så 
 
 - [Ägande o grundtrygghet – Ekonomiska systemet](<../../Ekonomiska systemet/Ägande o grundtrygghet/Ägande o grundtrygghet.md>)
 
-- [Arbete och bidrag – Sociala o kulturella systemet](<../../Sociala o kulturella systemet/Arbete och bidrag/Arbete och bidrag.md>)
+- [Arbete o ömsesidighet – Sociala o kulturella systemet](<../../Sociala o kulturella systemet/Arbete o ömsesidighet/Arbete o ömsesidighet.md>)
 
 - [FNs SDGs – Ramverk](<../../Ramverk/FNs SDGs/FNs SDGs.md>)
 

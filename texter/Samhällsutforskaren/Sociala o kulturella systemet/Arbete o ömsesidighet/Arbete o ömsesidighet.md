@@ -1,3 +1,5 @@
+<!-- beskrivning: Varför betyder arbete så mycket, och måste alla bidra på samma sätt? Om lönearbete, obetalt arbete och vad vi är skyldiga varandra. -->
+
 ## Varför betyder arbete så mycket för oss?
 
 Därför att det ger mer än lön. Arbete kan ge struktur i vardagen, gemenskap, identitet och känslan av att behövas. För många är svaret på frågan "vad gör du?" en stor del av hur de ser på sig själva.

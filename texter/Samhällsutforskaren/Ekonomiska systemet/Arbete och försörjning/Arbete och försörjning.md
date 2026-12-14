@@ -68,7 +68,7 @@ I dagens ekonomiska system är arbete starkt kopplat till både försörjning oc
 
 ## Kopplingar till andra delar av samhället
 
-- [Arbete och bidrag – Sociala o kulturella systemet](<../../Sociala o kulturella systemet/Arbete och bidrag/Arbete och bidrag.md>)
+- [Arbete o ömsesidighet – Sociala o kulturella systemet](<../../Sociala o kulturella systemet/Arbete o ömsesidighet/Arbete o ömsesidighet.md>)
 
 - [Gott liv – Sociala o kulturella systemet](<../../Sociala o kulturella systemet/Gott liv/Gott liv.md>)
 

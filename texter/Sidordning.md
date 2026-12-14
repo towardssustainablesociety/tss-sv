@@ -41,7 +41,7 @@ Startsidan Hållbart samhälle och de andra toppsidorna ligger bredvid varandra 
   - Sociala o kulturella systemet
     - Gott liv
     - Livsvillkor o möjligheter
-    - Arbete och bidrag
+    - Arbete o ömsesidighet
     - Normer, värderingar och ideal
     - Kultur o bildning
     - Tillit o gemenskap

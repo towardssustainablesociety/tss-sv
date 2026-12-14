@@ -12,7 +12,7 @@ Det paradoxala är att det också finns en verklig brådska. Varje år med höga
 
 Jo, det är det. Arbetslöshet är inget litet pris. Den slår mot inkomsten, hälsan och självkänslan. I början av 1990-talet steg arbetslösheten i Sverige från omkring 3 till 12 procent på några år, och den som minns det vet vad som står på spel. Den som säger "jobben först" har alltså ett starkt argument, och det är därför tidspressen är så svår att bryta.
 
-Men "jobben först" betyder ofta just de här jobben, här och nu. Att till varje pris skydda dem kan hålla liv i verksamheter som ändå saknar framtid, och då blir omställningen hårdare när den till slut kommer. Det tas upp på [Arbete och bidrag](<../../Sociala o kulturella systemet/Arbete och bidrag/Arbete och bidrag.md>) i Sociala o kulturella systemet.
+Men "jobben först" betyder ofta just de här jobben, här och nu. Att till varje pris skydda dem kan hålla liv i verksamheter som ändå saknar framtid, och då blir omställningen hårdare när den till slut kommer. Det tas upp på [Arbete o ömsesidighet](<../../Sociala o kulturella systemet/Arbete o ömsesidighet/Arbete o ömsesidighet.md>) i Sociala o kulturella systemet.
 
 Ingen ska behöva välja mellan att försörja sig och att bidra till ett hållbart samhälle. Det ansvaret ligger på samhället, inte på den enskilde. Det som behövs är att människor kan vara trygga medan jobben förändras.
 
@@ -60,7 +60,7 @@ Därför räcker det inte att uppmana till långsiktighet. Det som hjälper är 
 
 - [Långsiktighet o framtid – Demokratiska systemet](<../../Demokratiska systemet/Långsiktighet o framtid/Långsiktighet o framtid.md>)
 
-- [Arbete och bidrag – Sociala o kulturella systemet](<../../Sociala o kulturella systemet/Arbete och bidrag/Arbete och bidrag.md>)
+- [Arbete o ömsesidighet – Sociala o kulturella systemet](<../../Sociala o kulturella systemet/Arbete o ömsesidighet/Arbete o ömsesidighet.md>)
 
 - [Spänningar och konflikter – Sociala o kulturella systemet](<../../Sociala o kulturella systemet/Spänningar och konflikter/Spänningar och konflikter.md>)
 

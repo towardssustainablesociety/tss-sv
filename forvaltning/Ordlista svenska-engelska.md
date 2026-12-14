@@ -53,7 +53,7 @@ Samma ordning och samma mappindelning som `texter/Sidordning.md`. Det engelska n
 | Sociala o kulturella systemet | The Social and Cultural System |
 | Gott liv | A Good Life |
 | Livsvillkor o möjligheter | Living Conditions and Chances |
-| Arbete och bidrag | Work and Contribution |
+| Arbete o ömsesidighet | Work and Contribution |
 | Normer, värderingar och ideal | Norms, Values and Ideals |
 | Kultur o bildning | Culture and Learning |
 | Tillit o gemenskap | Trust and Community |
