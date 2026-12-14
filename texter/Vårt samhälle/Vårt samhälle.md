@@ -54,7 +54,7 @@ Därför går det sällan att lösa ett problem i ett system i taget. Den som ba
 
 För att felen sitter i hur systemen fungerar, inte i att människor är onda eller dumma. Fyra mönster återkommer i alla fyra systemen:
 
-- **Kortsiktighet.** Valperioder, kvartalsrapporter och budgetår belönar det som syns snabbt, medan kostnaderna kommer senare.
+- **Kortsiktighet.** Valperioder, kvartalsrapporter och budgetår belönar det som syns snabbt, medan kostnaderna kommer senare. Och den som är otrygg har sällan råd att vänta, vilket beskrivs på [Tidspress o trygghet](<../Samhällsutforskaren/Ekonomiska systemet/Tidspress o trygghet/Tidspress o trygghet.md>).
 
 - **Externalisering.** Kostnader skjuts över på andra, på naturen, andra länder eller kommande generationer, och syns därför inte i priset.
 

@@ -48,6 +48,7 @@ Samma ordning och samma mappindelning som `texter/Sidordning.md`. Det engelska n
 | Ägande o grundtrygghet | Ownership and Basic Security |
 | Tillväxt och utveckling | Growth and Development |
 | Politik och förändring | Politics and Change |
+| Tidspress o trygghet | Time Pressure and Security |
 | Ekonomin och det hållbara samhället | The Economy and the Sustainable Society |
 | Sociala o kulturella systemet | The Social and Cultural System |
 | Gott liv | A Good Life |

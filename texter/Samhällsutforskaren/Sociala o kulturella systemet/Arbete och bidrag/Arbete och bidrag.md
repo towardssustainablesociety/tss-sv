@@ -56,6 +56,8 @@ Ett hållbart samhälle bygger på ömsesidighet kring grunden: den som kan bidr
 
 - [Beslut och styrning – Demokratiska systemet](<../../Demokratiska systemet/Beslut och styrning/Beslut och styrning.md>)
 
+- [Tidspress o trygghet – Ekonomiska systemet](<../../Ekonomiska systemet/Tidspress o trygghet/Tidspress o trygghet.md>)
+
 ## Externa källor
 
 - [ILO, Care Work and Care Jobs for the Future of Decent Work (2018)](https://www.ilo.org/resource/news/ilo-calls-urgent-action-prevent-looming-global-care-crisis)

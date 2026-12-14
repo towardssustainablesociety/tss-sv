@@ -44,6 +44,8 @@ Men Sverige har visat att det går att fatta beslut som håller över flera mand
 
 - [Visionen – Vårt samhälle](<../../../Vårt samhälle/Visionen/Visionen.md>)
 
+- [Tidspress o trygghet – Ekonomiska systemet](<../../Ekonomiska systemet/Tidspress o trygghet/Tidspress o trygghet.md>)
+
 ## Externa källor
 
 - [Riksdagen, Interpellation 2022/23:18 Det politiska ansvaret för pensionssystemet](https://data.riksdagen.se/dokument/HA1018.html)

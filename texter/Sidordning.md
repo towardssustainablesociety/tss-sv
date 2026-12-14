@@ -36,6 +36,7 @@ Startsidan Hållbart samhälle och de andra toppsidorna ligger bredvid varandra 
     - Ägande o grundtrygghet
     - Tillväxt och utveckling
     - Politik och förändring
+    - Tidspress o trygghet
     - Ekonomin och det hållbara samhället
   - Sociala o kulturella systemet
     - Gott liv
