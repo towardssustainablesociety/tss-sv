@@ -22,6 +22,8 @@ Att bli fossilfri räcker inte heller för att bli hållbar. Fossila bränslen d
 
 Forskningen pekar därför allt oftare på efterfrågan. FN:s klimatpanel IPCC bedömer att förändringar i hur vi bor, äter och reser kan minska utsläppen med 40–70 procent till 2050. Poängen är att människor behöver värme, mat och transporter, inte energi i sig. En studie från 2020 räknade ut att ett anständigt liv för omkring tio miljarder människor skulle kunna klaras med mindre än 40 procent av dagens globala energianvändning, om konsumtionen förändras och de stora klyftorna minskar.
 
+Ett aktuellt exempel är artificiell intelligens. Det är inte lagringen av data som kräver mycket el, utan beräkningarna, både när en AI-modell tränas och varje gång den används. Enligt Internationella energiorganet IEA använde världens datacenter omkring 485 terawattimmar el 2025, och användningen väntas ungefär fördubblas till 2030. Det är ungefär lika mycket som hela Japan använder i dag, och AI är den viktigaste orsaken. Energin per AI-fråga minskar snabbt, men användningen växer ännu snabbare, och nya tjänster som videogenerering kräver många gånger mer el per fråga än text. Det är [rekyleffekten](<../Resurser o material/Resurser o material.md>) igen. Dessutom bygger flera företag och stater egna modeller och datacenter parallellt för att inte hamna efter.
+
 Energi som byggs ut utan att någon frågar vad den ska användas till riskerar alltså att hålla liv i samma ohållbara produktion, bara med en ny energikälla. Frågan är inte bara hur mycket energi vi kan få fram, utan vad vi behöver den till.
 
 ## Räcker det med cirkulär ekonomi?
@@ -70,6 +72,8 @@ Teknik, fossilfri energi och kretslopp behövs, men de räcker inte ensamma så 
 
 - [Beslut och styrning – Demokratiska systemet](<../../Demokratiska systemet/Beslut och styrning/Beslut och styrning.md>)
 
+- [Ägande o grundtrygghet – Ekonomiska systemet](<../../Ekonomiska systemet/Ägande o grundtrygghet/Ägande o grundtrygghet.md>)
+
 - [Arbete och bidrag – Sociala o kulturella systemet](<../../Sociala o kulturella systemet/Arbete och bidrag/Arbete och bidrag.md>)
 
 - [FNs SDGs – Ramverk](<../../Ramverk/FNs SDGs/FNs SDGs.md>)
@@ -87,5 +91,9 @@ Teknik, fossilfri energi och kretslopp behövs, men de räcker inte ensamma så 
 - [IPCC, AR6 WGIII kapitel 5, Demand, services and social aspects of mitigation (2022)](https://www.ipcc.ch/report/ar6/wg3/downloads/report/IPCC_AR6_WGIII_Chapter_05.pdf)
 
 - [IIASA, Decent living for all does not have to cost the Earth (2020)](https://iiasa.ac.at/news/oct-2020/decent-living-for-all-does-not-have-to-cost-earth)
+
+- [IEA, Energy and AI (2025)](https://www.iea.org/reports/energy-and-ai)
+
+- [IEA, Key Questions on Energy and AI (2026)](https://www.iea.org/reports/key-questions-on-energy-and-ai)
 
 - [RSM, Final green light for the Nature Restoration Law (2024)](https://www.rsm.global/belgium/en/insights/final-green-light-nature-restoration-law)

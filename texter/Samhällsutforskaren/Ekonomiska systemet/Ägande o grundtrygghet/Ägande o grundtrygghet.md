@@ -22,6 +22,8 @@ Nya Karolinska i Solna byggdes och drivs i samverkan med privata företag, med a
 
 Även staten hyr i regel sina lokaler. Polisen hyr sitt nya hus i Borlänge av fastighetsbolaget Hemsö med ett 15-årigt avtal, som regeringen godkände 2023. Avtal längre än sex år kräver regeringens medgivande, just för att långa hyresavtal binder staten. Principen blir: **konkurrens där det är lätt att byta, ägande där det är svårt att byta.**
 
+Samma fråga gäller artificiell intelligens. De största AI-modellerna ägs av ett fåtal företag, och den som bygger sin verksamhet på en av dem kan få svårt att byta. Det finns redan offentliga alternativ. I Schweiz har de tekniska högskolorna tagit fram språkmodellen Apertus på en offentlig superdator och publicerat allt: modellen, koden och vilka data den har tränats på. EU har valt ut 19 så kallade AI-fabriker, offentliga superdatorer för AI, varav en i Sverige. Om sådana gemensamma modeller kan hålla jämna steg med de privata är ännu en öppen fråga. En gemensam modell kan också spara den el som går åt när många bygger samma sak parallellt, men inte den el som går åt när modellerna används.
+
 ## Sköter staten det den äger bättre?
 
 Nej, inte automatiskt. Kritikerna har rätt i att offentligt ägande inte garanterar god förvaltning. Offentliga verksamheter kan bli tröga, och politiker kan använda dem för kortsiktiga syften.
@@ -68,6 +70,8 @@ Grundtryggheten bygger då inte på att priset på ens bostad stiger, utan på a
 
 - [Resurser o material – Ekologiska systemet](<../../Ekologiska systemet/Resurser o material/Resurser o material.md>)
 
+- [Omställning o möjligheter – Ekologiska systemet](<../../Ekologiska systemet/Omställning o möjligheter/Omställning o möjligheter.md>)
+
 - [Gott liv – Sociala o kulturella systemet](<../../Sociala o kulturella systemet/Gott liv/Gott liv.md>)
 
 - [Livsvillkor o möjligheter – Sociala o kulturella systemet](<../../Sociala o kulturella systemet/Livsvillkor o möjligheter/Livsvillkor o möjligheter.md>)
@@ -91,6 +95,10 @@ Grundtryggheten bygger då inte på att priset på ens bostad stiger, utan på a
 - [Förordning (1993:528) om statliga myndigheters lokalförsörjning](https://lagen.nu/1993:528)
 
 - [Nobelpriset, Elinor Ostrom, ekonomipriset 2009](https://www.nobelprize.org/prizes/economic-sciences/2009/ostrom/facts/)
+
+- [EPFL, Apertus: a fully open, transparent, multilingual language model (2025)](https://ai.epfl.ch/apertus-a-fully-open-transparent-multilingual-language-model)
+
+- [EuroHPC, EuroHPC JU selects six additional AI Factories (2025)](https://www.eurohpc-ju.europa.eu/eurohpc-ju-selects-six-additional-ai-factories-expand-europes-ai-capabilities-2025-10-10_en)
 
 - [Lag (2006:412) om allmänna vattentjänster](https://lagen.nu/2006:412)
 
