@@ -52,6 +52,8 @@ Delvis, och det är det starkaste argumentet för fortsatt ekonomisk tillväxt. 
 
 Men bilden ändras när man räknar med det vi konsumerar. Utsläppen kan räknas på två sätt. Det ena räknar det som släpps ut inom Sveriges gränser, även när det som tillverkas här exporteras. Det andra räknar utsläppen från allt svenskarna köper, var i världen de än uppstår.
 
+![Sveriges utsläpp 2024 räknat på två sätt: 47,5 miljoner ton inom Sveriges gränser, men 79 miljoner ton från svenskarnas konsumtion, varav 48 i andra länder. Rimlig andel per person: 7,6 ton i dag, 2,5 ton 2030, 1,4 ton 2040 och 0,7 ton 2050](<Sveriges utsläpp 2026-12-20.png>)
+
 | 2024, miljoner ton växthusgaser | I Sverige | I andra länder | Totalt |
 |---|---|---|---|
 | Utsläpp inom Sveriges gränser | 47,5 | – | 47,5 |
