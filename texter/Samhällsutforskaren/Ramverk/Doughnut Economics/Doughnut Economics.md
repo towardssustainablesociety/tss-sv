@@ -6,6 +6,8 @@ Munkens yttre kant, det **ekologiska taket**, beskriver de gränser som mänskli
 
 Mellan den sociala grunden och det ekologiska taket finns det som Doughnut Economics kallar ett **säkert och rättvist utrymme** för mänskligheten. Det är inom detta utrymme som människor kan tillgodose sina behov samtidigt som planetens livsuppehållande system bevaras.
 
+![Munken i Doughnut Economics: i mitten den sociala grunden med grundbehov som mat, vatten, hälsa, utbildning, bostad, energi och inflytande, där brister uppstår under grunden; runt den det säkra och rättvisa utrymmet; ytterst det ekologiska taket med de nio planetära gränserna, där överbelastning uppstår över taket](<Munken 2026-12-20.png>)
+
 ## Doughnut Economics i TSS
 
 I TSS kompletterar Doughnut Economics FN:s SDGs och Planetära gränser i Ramverket. SDGs hjälper till att beskriva vilka områden en hållbar samhällsutveckling behöver omfatta. Planetära gränser beskriver de ekologiska förutsättningar som behöver respekteras. Doughnut Economics knyter samman de sociala och ekologiska dimensionerna och visar utrymmet mellan dem.
