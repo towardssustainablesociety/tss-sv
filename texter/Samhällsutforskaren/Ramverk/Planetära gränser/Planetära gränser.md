@@ -26,6 +26,8 @@ De nio planetära gränserna gäller:
 
 Alla nio gränser bedömdes för första gången i en vetenskaplig sammanställning 2023. Då var sex av nio överskridna. Enligt Planetary Health Check 2025 är sju av nio nu överskridna, sedan också havsförsurningen har passerat sin gräns. Hur det står till med planeten beskrivs närmare på sidan [Planetens tillstånd](<../../Ekologiska systemet/Planetens tillstånd/Planetens tillstånd.md>) i Ekologiska systemet.
 
+![De nio planetära gränserna 2025: sju är överskridna och blir sämre (klimatet, den biologiska mångfalden, markanvändningen, sötvattnet, kväve- och fosforflödena, nya kemiska ämnen och havsförsurningen), två är inom gränsen (ozonskiktet och luftens partiklar)](<De nio planetära gränserna 2026-12-20.png>)
+
 ## Planetära gränser i TSS
 
 För TSS beskriver Planetära gränser en grundläggande förutsättning för visionen om ett hållbart samhälle: samhällets utveckling behöver rymmas inom planetens ekologiska förutsättningar.
