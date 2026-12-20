@@ -26,6 +26,8 @@ Nivåerna är ingen trappa där den översta bestämmer allt. Verksamheter går 
 
 Ta resan till jobbet. Den ser ut som ett privat val, men den avgörs på alla nivåer samtidigt.
 
+![Resan till jobbet avgörs på åtta samhällsnivåer: hushållet, föreningar och grannskap, verksamheten, kommunen, regionen, staten, EU och världen. På varje nivå finns alla fyra systemen: ekologiska, ekonomiska, sociala och demokratiska](<Samma fråga på åtta nivåer 2026-12-20.png>)
+
 Hushållet väljer bil, buss eller cykel, och var man bor i förhållande till jobbet. Arbetsgivaren bestämmer om det finns gratis parkering, cykelgarage eller möjlighet att arbeta hemifrån. Kommunen avgör var bostäder och arbetsplatser hamnar och om det finns cykelvägar. Regionen och kommunerna bestämmer hur ofta bussen går. Staten sätter skatten på bensin och diesel och bestämmer reseavdraget. EU inför från 2028 ett utsläppstak för bränslen till vägtrafik och uppvärmning. Och klimatavtalen mellan världens länder sätter målet som allt detta ska leda mot.
 
 På varje nivå finns alla fyra systemen: utsläppen (ekologiska), kostnaden (ekonomiska), vanorna och vad som räknas som normalt (sociala) och vem som bestämmer (demokratiska). Det som skiljer är hur stort handlingsutrymmet är och hur långt följderna når.
